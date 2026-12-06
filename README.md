@@ -4,19 +4,21 @@
 
 A traceability workspace for reviewing requirements, design intent and implementation evidence together. Review a fictional release, mark checks as pass or fail, record evidence and decide whether changes are required or the release can be approved.
 
-[Read the portfolio case study](https://ayushahirahsalem.framer.website/quality-control-workspace) · [Architecture and decisions](docs/architecture.md) · [Verification evidence](docs/verification.md)
+[Try the live demo](https://aiu-lab-engineering-demos.ayu-aiulab.chatgpt.site/quality) · [Read the portfolio case study](https://ayushahirahsalem.framer.website/quality-control-workspace) · [Architecture and decisions](docs/architecture.md) · [Verification evidence](docs/verification.md)
+
+The [hosted implementation](https://github.com/ayushrhslm-oss/engineering-demo-lab) reuses this interface and review rules with anonymous, isolated database sessions. The hosted smoke test verifies the release gate, approval locking, evidence export, session separation and reset. No sign in is required.
 
 > This is an independent educational reconstruction. All records, requirements and visual examples are fictional. It does not connect to employer systems, Figma, Confluence, staging environments or internal data. Demo role selection is not authentication.
 
 ## Recruiter quick read
 
-| Evidence             | What to inspect                                                                        |
-| -------------------- | -------------------------------------------------------------------------------------- |
-| Product ownership    | Acceptance criteria, evidence review and explicit release decisions                    |
-| Software engineering | Typed review state, Node HTTP API, local persistence and CSV export                    |
-| Delivery governance  | Required check gate, review notes, approval lock and activity history                  |
-| Quality verification | Six passing automated checks covering review rules and persistent HTTP workflows       |
-| Boundaries           | Independent local demonstration; no employer integrations or production authentication |
+| Evidence             | What to inspect                                                                  |
+| -------------------- | -------------------------------------------------------------------------------- |
+| Product ownership    | Acceptance criteria, evidence review and explicit release decisions              |
+| Software engineering | Typed review state, Node HTTP API, local persistence and CSV export              |
+| Delivery governance  | Required check gate, review notes, approval lock and activity history            |
+| Quality verification | Six passing automated checks covering review rules and persistent HTTP workflows |
+| Boundaries           | Independent demonstration; no employer integrations or production authentication |
 
 ## What works
 
@@ -72,7 +74,7 @@ Six automated tests cover evidence requirements, reviewer rules, required check 
 
 ## Evidence and ownership
 
-The first implementation was generated with AI assisted coding (Codex) from the portfolio product brief. It is a working draft for Ayu to review, refine and validate before public release. The repository documents what the demo actually does and what it does not do.
+This independent portfolio reconstruction was developed with AI assisted coding (Codex) from the portfolio product brief. Its implementation, regression checks and architectural decisions are publicly available for technical review. The repository documents the actual behaviour and limitations of the demonstration, including what is simulated.
 
 This implementation demonstrates traceability, product ownership through acceptance criteria, typed API contracts, full stack implementation, validation and documented release decisions. It is not the proprietary deployed workspace discussed in the case study. No employer implementation, confidential data or business metrics are included.
 
