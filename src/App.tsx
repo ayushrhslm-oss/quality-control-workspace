@@ -114,7 +114,7 @@ export default function App() {
     <div className="shell">
       <header className="header">
         <a
-          href="https://rational-speech-231307.framer.app/quality-control-workspace"
+          href="https://ayushahirahsalem.framer.website/quality-control-workspace"
           className="brand"
         >
           <span className="logo">a.</span>

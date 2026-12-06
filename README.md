@@ -4,9 +4,19 @@
 
 A traceability workspace for reviewing requirements, design intent and implementation evidence together. Review a fictional release, mark checks as pass or fail, record evidence and decide whether changes are required or the release can be approved.
 
-[Read the portfolio case study](https://rational-speech-231307.framer.app/quality-control-workspace)
+[Read the portfolio case study](https://ayushahirahsalem.framer.website/quality-control-workspace) · [Architecture and decisions](docs/architecture.md) · [Verification evidence](docs/verification.md)
 
 > This is an independent educational reconstruction. All records, requirements and visual examples are fictional. It does not connect to employer systems, Figma, Confluence, staging environments or internal data. Demo role selection is not authentication.
+
+## Recruiter quick read
+
+| Evidence | What to inspect |
+| --- | --- |
+| Product ownership | Acceptance criteria, evidence review and explicit release decisions |
+| Software engineering | Typed review state, Node HTTP API, local persistence and CSV export |
+| Delivery governance | Required check gate, review notes, approval lock and activity history |
+| Quality verification | Six passing automated checks covering review rules and persistent HTTP workflows |
+| Boundaries | Independent local demonstration; no employer integrations or production authentication |
 
 ## What works
 
