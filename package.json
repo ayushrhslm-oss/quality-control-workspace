@@ -1,0 +1,31 @@
+{
+  "name": "quality-control-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "pnpm build && node --watch server/index.ts",
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "start": "node server/index.ts",
+    "test": "node --test tests/*.test.ts",
+    "check": "tsc --noEmit && node --test tests/*.test.ts",
+    "format": "prettier --write src server tests scripts docs README.md package.json tsconfig.json index.html .github/workflows/ci.yml",
+    "format:check": "prettier --check src server tests scripts docs README.md package.json tsconfig.json index.html .github/workflows/ci.yml"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.13",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3",
+    "esbuild-wasm": "0.28.2",
+    "prettier": "3.10.2"
+  }
+}
