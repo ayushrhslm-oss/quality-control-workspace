@@ -8,6 +8,7 @@ Local verification of v0.1 on 6 December 2026. These are outcomes for the indepe
 - Domain and HTTP integration tests: 6/6 passing.
 - Production asset build passed.
 - Persistence verified across server restart in the integration test.
+- Initial [GitHub Actions quality checks](https://github.com/ayushrhslm-oss/quality-control-workspace/actions/runs/47589695093) completed successfully after upload.
 
 ## Browser walkthrough
 
@@ -20,4 +21,4 @@ The built UI was loaded in Chrome, and checked at desktop, 390 px and 320 px wid
 
 ## Limits
 
-This is a local, single user demonstration. CI is configured for GitHub Actions but has not yet run remotely. Real identity, concurrent access, external integrations and public hosting remain out of scope for this version.
+This is a local, single user demonstration. Real identity, concurrent access, external integrations and public hosting remain out of scope for this version.
