@@ -10,13 +10,13 @@ A traceability workspace for reviewing requirements, design intent and implement
 
 ## Recruiter quick read
 
-| Evidence | What to inspect |
-| --- | --- |
-| Product ownership | Acceptance criteria, evidence review and explicit release decisions |
-| Software engineering | Typed review state, Node HTTP API, local persistence and CSV export |
-| Delivery governance | Required check gate, review notes, approval lock and activity history |
-| Quality verification | Six passing automated checks covering review rules and persistent HTTP workflows |
-| Boundaries | Independent local demonstration; no employer integrations or production authentication |
+| Evidence             | What to inspect                                                                        |
+| -------------------- | -------------------------------------------------------------------------------------- |
+| Product ownership    | Acceptance criteria, evidence review and explicit release decisions                    |
+| Software engineering | Typed review state, Node HTTP API, local persistence and CSV export                    |
+| Delivery governance  | Required check gate, review notes, approval lock and activity history                  |
+| Quality verification | Six passing automated checks covering review rules and persistent HTTP workflows       |
+| Boundaries           | Independent local demonstration; no employer integrations or production authentication |
 
 ## What works
 
